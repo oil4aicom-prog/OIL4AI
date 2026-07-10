@@ -1,2 +1,2 @@
 # OIL4AI
-Official repository for OIL4AI: Layer 1 ecosystem for smart energy management and automated treasury deployment, powered by the USDX Universal Stablecoin.
+Official repository for OIL4AI: The core infrastructure and strategic launchpad deployed on the BNB Chain, engineered to power the capitalization, development, and genesis of USDX Blockchain Layer 1.
